@@ -1986,6 +1986,29 @@ textarea.form-control {
   color: var(--clr-accent);
   background: rgba(15, 20, 28, 0.92);
 }
+.music-hint {
+  position: fixed;
+  bottom: 5.5rem;
+  left: 1.25rem;
+  z-index: 9999;
+  background: rgba(15, 20, 28, 0.85);
+  backdrop-filter: blur(8px);
+  color: var(--clr-text-muted);
+  font-size: 0.75rem;
+  font-family: var(--font-body);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  pointer-events: none;
+  animation: hint-fade 3s ease forwards;
+  white-space: nowrap;
+}
+@keyframes hint-fade {
+  0% { opacity: 0; transform: translateY(6px); }
+  15% { opacity: 1; transform: translateY(0); }
+  75% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
 .music-toggle-btn.pulse {
   animation: music-pulse 1.8s ease-in-out infinite;
 }

@@ -916,6 +916,9 @@
     <source src="Assets/chill-hiphop.mp3?v=3" type="audio/mpeg" />
   </audio>
 
+  <!-- Music hint -->
+  <div class="music-hint" id="musicHint">🎵 Tap anywhere for music</div>
+
   <!-- Music Toggle Button -->
   <button class="music-toggle-btn active" id="musicToggle" aria-label="Toggle background music" title="Toggle music">
     <svg class="music-icon-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -947,17 +950,20 @@
         iconOff.style.display = state ? 'none' : 'block';
       }
 
+      var hint = document.getElementById('musicHint');
+
       function startMusic() {
         if (started) return;
         started = true;
-        ['click','scroll','keydown','touchstart','mousemove'].forEach(function(e) {
+        ['pointerdown','keydown','touchstart'].forEach(function(e) {
           document.removeEventListener(e, startMusic);
         });
+        if (hint) hint.style.display = 'none';
         audio.play().then(function() { setPlaying(true); }).catch(function() {});
       }
 
-      // Set up interaction listeners immediately so scroll/click triggers music
-      ['click','scroll','keydown','touchstart','mousemove'].forEach(function(e) {
+      // Only valid activation events work for autoplay
+      ['pointerdown','keydown','touchstart'].forEach(function(e) {
         document.addEventListener(e, startMusic, { passive: true });
       });
 
