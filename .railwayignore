@@ -1,4 +1,17 @@
-# Dev/upload scripts — not needed on server
+# Large videos — hosted on GitHub CDN
+Assets/Bonez*.mp4
+Assets/Bonez*.mov
+Assets/1000003250.mp4
+Assets/Comp Sites/
+
+# Hero video (1000003272.mp4 at 9.2MB) IS included — needed for mobile
+
+# Unused music files
+Assets/lofi-bg.mp3
+Assets/upbeat1.mp3
+Assets/upbeat2.mp3
+
+# Dev scripts
 upload_videos.py
 make_unlisted.py
 client_secrets.json

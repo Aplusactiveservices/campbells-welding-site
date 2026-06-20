@@ -93,8 +93,8 @@
 
     <!-- Video Background -->
     <div class="hero-video-wrap" aria-hidden="true">
-      <video class="hero-video" autoplay muted loop playsinline poster="Assets/Bonez Clip 2.mp4.png">
-        <source src="https://github.com/Aplusactiveservices/campbells-welding-site/releases/download/v1.0/Bonez-Clip-2.mp4" type="video/mp4" />
+      <video class="hero-video" autoplay muted loop playsinline poster="Assets/New Pictures/Image 8.png">
+        <source src="Assets/1000003272.mp4" type="video/mp4" />
       </video>
     </div>
 
@@ -931,6 +931,16 @@
   </button>
 
   <script src="js/main.js"></script>
+  <script>
+    // Force hero video to play on mobile
+    var heroVid = document.querySelector('.hero-video');
+    if (heroVid) {
+      heroVid.play().catch(function() {});
+      document.addEventListener('touchstart', function() {
+        heroVid.play().catch(function() {});
+      }, { once: true, passive: true });
+    }
+  </script>
   <script>
     (function() {
       var btn = document.getElementById('musicToggle');
