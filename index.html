@@ -93,8 +93,8 @@
 
     <!-- Video Background -->
     <div class="hero-video-wrap" aria-hidden="true">
-      <video class="hero-video" autoplay muted loop playsinline poster="Assets/New Pictures/Image 8.png">
-        <source src="https://github.com/Aplusactiveservices/campbells-welding-site/releases/download/v1.0/1000003272.mp4" type="video/mp4" />
+      <video class="hero-video" autoplay muted loop playsinline poster="Assets/Bonez Clip 2.mp4.png">
+        <source src="https://github.com/Aplusactiveservices/campbells-welding-site/releases/download/v1.0/Bonez-Clip-2.mp4" type="video/mp4" />
       </video>
     </div>
 
@@ -942,6 +942,7 @@
       function setPlaying(state) {
         playing = state;
         btn.classList.toggle('active', state);
+        btn.classList.remove('pulse');
         iconOn.style.display = state ? 'block' : 'none';
         iconOff.style.display = state ? 'none' : 'block';
       }
@@ -949,27 +950,18 @@
       function startMusic() {
         if (started) return;
         started = true;
-        ['click','scroll','keydown','touchstart'].forEach(function(e) {
+        ['click','scroll','keydown','touchstart','mousemove'].forEach(function(e) {
           document.removeEventListener(e, startMusic);
         });
-        audio.play().then(function() { setPlaying(true); }).catch(function() { setPlaying(false); });
+        audio.play().then(function() { setPlaying(true); }).catch(function() {});
       }
 
-      // Try autoplay immediately
-      audio.play().then(function() {
-        started = true;
-        setPlaying(true);
-      }).catch(function() {
-        // Blocked — start on first interaction
-        setPlaying(false);
-        btn.classList.add('pulse');
-        ['click','scroll','keydown','touchstart'].forEach(function(e) {
-          document.addEventListener(e, startMusic, { once: true, passive: true });
-        });
+      // Set up interaction listeners immediately so scroll/click triggers music
+      ['click','scroll','keydown','touchstart','mousemove'].forEach(function(e) {
+        document.addEventListener(e, startMusic, { passive: true });
       });
 
       btn.addEventListener('click', function(e) {
-        e.stopPropagation();
         if (playing) {
           audio.pause();
           playing = false;
