@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Campbell's Welding & Fabrication — Expert MIG, TIG & Stick welding in North Carolina. Custom fabrication, mobile welding, and equipment repair. Call 980-800-5124." />
+  <meta name="theme-color" content="#0b0f14" />
+  <title>Campbell's Welding & Fabrication | North Carolina</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       FLOATING QUOTE BUTTON
+  ====================================================== -->
+  <button class="floating-quote-btn" onclick="document.getElementById('quote').scrollIntoView({behavior:'smooth'})">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+    </svg>
+    <span class="label">Book Your Service</span>
+  </button>
+
+  <!-- =====================================================
+       NAVIGATION
+  ====================================================== -->
+  <nav class="nav transparent" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="#" class="nav-logo" aria-label="Campbell's Welding & Fabrication home">
+        <span class="nav-logo-main">Campbell<span>'s</span></span>
+        <span class="nav-logo-sub">Welding &amp; Fabrication</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Our Work</a></li>
+        <li><a href="#why">Why Us</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Desktop Actions -->
+      <div class="nav-actions">
+        <a href="tel:9808005124" class="nav-phone" aria-label="Call us">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.68 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          980-800-5124
+        </a>
+        <a href="#quote" class="btn btn-primary">Book Your Service</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button class="nav-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="nav-drawer" role="dialog" aria-label="Mobile navigation">
+    <a href="#services">Services</a>
+    <a href="#work">Our Work</a>
+    <a href="#why">Why Us</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="tel:9808005124" style="color:var(--clr-accent);border-bottom:none;display:flex;align-items:center;gap:8px;">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.68 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Call 980-800-5124
+    </a>
+    <a href="#quote" class="btn btn-primary" style="text-align:center;justify-content:center;">Book Your Service</a>
+  </div>
+
+  <!-- =====================================================
+       HERO
+  ====================================================== -->
+  <section class="hero" id="home">
+
+    <!-- Video Background -->
+    <div class="hero-video-wrap" aria-hidden="true">
+      <video class="hero-video" autoplay muted loop playsinline poster="Assets/Bonez Clip 2.mp4.png">
+        <source src="Assets/Bonez Clip 2.mp4" type="video/mp4" />
+        <source src="Assets/Bonez Clip 2.mov" type="video/quicktime" />
+      </video>
+    </div>
+
+    <!-- Overlay -->
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <!-- Content -->
+    <div class="hero-content container">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        North Carolina's Premier Welding &amp; Fabrication
+      </div>
+
+      <h1 class="hero-headline">
+        Precision Welding.
+        <em>Reliable Results.</em>
+      </h1>
+
+      <p class="hero-sub">
+        Serving North Carolina with expert MIG, TIG &amp; Stick welding — from custom fabrication to mobile on-site repairs. If it needs welding, we get it done right.
+      </p>
+
+      <div class="hero-ctas">
+        <a href="#quote" class="btn btn-primary btn-xl">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Book Your Service
+        </a>
+        <a href="#work" class="btn btn-outline btn-xl">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          Watch Our Work
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="hero-scroll-indicator" aria-hidden="true">
+      <div class="scroll-track"><div class="scroll-dot"></div></div>
+      <span>Scroll</span>
+    </div>
+
+  </section>
+
+  <!-- =====================================================
+       TRUST BAR (Scrolling Ticker)
+  ====================================================== -->
+  <div class="trust-bar" aria-label="Services overview">
+    <div class="trust-bar-track" aria-hidden="true">
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>MIG Welding</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>TIG Welding</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Stick Welding</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Custom Fabrication</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Mobile Welding</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Aluminum &amp; Steel</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Equipment Repair</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>On-Site Service</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Structural Welding</div>
+      <div class="trust-divider"></div>
+      <!-- Duplicate for seamless loop -->
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>MIG Welding</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>TIG Welding</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Stick Welding</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Custom Fabrication</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Mobile Welding</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Aluminum &amp; Steel</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Equipment Repair</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>On-Site Service</div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="var(--clr-accent)" stroke="none"><circle cx="12" cy="12" r="10"/></svg>Structural Welding</div>
+      <div class="trust-divider"></div>
+    </div>
+  </div>
+
+  <!-- =====================================================
+       STATS
+  ====================================================== -->
+  <section class="stats-section" aria-label="Company stats">
+    <div class="container">
+      <div class="stats-grid">
+
+        <div class="stat-item reveal">
+          <div class="stat-number" data-count="500" data-suffix="+">500+</div>
+          <div class="stat-label">Projects Completed</div>
+          <div class="stat-desc">Custom builds &amp; repairs</div>
+        </div>
+
+        <div class="stat-item reveal">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Welding Methods</div>
+          <div class="stat-desc">MIG · TIG · Stick</div>
+        </div>
+
+        <div class="stat-item reveal">
+          <div class="stat-number">24hr</div>
+          <div class="stat-label">Response Guarantee</div>
+          <div class="stat-desc">Quote same or next day</div>
+        </div>
+
+        <div class="stat-item reveal">
+          <div class="stat-number">100%</div>
+          <div class="stat-label">Mobile Capable</div>
+          <div class="stat-desc">We come to you</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       QUOTE FORM
+  ====================================================== -->
+  <section class="quote-section" id="quote">
+    <div class="container">
+      <div class="quote-split">
+
+        <!-- Left: Value Props -->
+        <div class="quote-info reveal-left">
+          <span class="section-label">Free Estimate</span>
+          <h2 class="section-heading">Get Your<br /><em>Quote Fast</em></h2>
+          <p class="section-sub">
+            Fill out the form and we'll reach out within 24 hours with a clear, no-obligation quote. No runaround — just honest pricing from a local craftsman you can trust.
+          </p>
+
+          <div class="quote-benefits">
+
+            <div class="quote-benefit">
+              <div class="quote-benefit-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div class="quote-benefit-text">
+                <strong>24-Hour Response Guarantee</strong>
+                <span>We respond to every quote request within one business day.</span>
+              </div>
+            </div>
+
+            <div class="quote-benefit">
+              <div class="quote-benefit-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div class="quote-benefit-text">
+                <strong>No-Obligation Quotes</strong>
+                <span>Get a price before you commit — zero pressure, ever.</span>
+              </div>
+            </div>
+
+            <div class="quote-benefit">
+              <div class="quote-benefit-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div class="quote-benefit-text">
+                <strong>Local &amp; Trusted</strong>
+                <span>A North Carolina business that shows up and delivers.</span>
+              </div>
+            </div>
+
+            <div class="quote-benefit">
+              <div class="quote-benefit-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              </div>
+              <div class="quote-benefit-text">
+                <strong>Mobile Service Available</strong>
+                <span>Can't bring it to us? We come to your job site.</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="reveal-right">
+          <div class="quote-form-wrap">
+            <h3 class="quote-form-title">Let's Get to Work</h3>
+
+            <form class="quote-form" id="quoteForm" novalidate>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fullName">Full Name <span class="required">*</span></label>
+                  <input type="text" id="fullName" name="name" class="form-control" placeholder="John Smith" required autocomplete="name" />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number <span class="required">*</span></label>
+                  <input type="tel" id="phone" name="phone" class="form-control" placeholder="(980) 555-0100" required autocomplete="tel" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="john@example.com" autocomplete="email" />
+              </div>
+
+              <div class="form-group">
+                <label for="serviceType">Service Needed <span class="required">*</span></label>
+                <select id="serviceType" name="service" class="form-control" required>
+                  <option value="" disabled selected>Select a service…</option>
+                  <option value="custom-fabrication">Custom Fabrication</option>
+                  <option value="mobile-welding">Mobile Welding (We come to you)</option>
+                  <option value="mig-welding">MIG Welding</option>
+                  <option value="tig-welding">TIG Welding</option>
+                  <option value="stick-welding">Stick Welding</option>
+                  <option value="structural">Structural Welding</option>
+                  <option value="equipment-repair">Equipment Repair</option>
+                  <option value="modifications">Repairs &amp; Modifications</option>
+                  <option value="aluminum">Aluminum Work</option>
+                  <option value="steel">Steel Fabrication</option>
+                  <option value="other">Other / Not Sure</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="description">Describe Your Project</label>
+                <textarea id="description" name="description" class="form-control" rows="4" placeholder="Tell us what needs to be built, fixed, or welded. The more detail, the better your quote…"></textarea>
+              </div>
+
+              <div class="form-group">
+                <label>Upload Reference Photos <span style="font-weight:400;color:var(--clr-text-muted)">(Optional)</span></label>
+                <div class="file-upload-area">
+                  <input type="file" id="jobImages" name="images" accept="image/*" multiple aria-label="Upload job reference images" />
+                  <div class="upload-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  </div>
+                  <div class="upload-text">Click to upload or drag &amp; drop photos</div>
+                  <div class="upload-hint">JPG, PNG, HEIC · Up to 10MB each · Max 8 photos</div>
+                </div>
+                <div class="file-preview" id="imagePreview"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="timeline">Timeline Needed</label>
+                <select id="timeline" name="timeline" class="form-control">
+                  <option value="" disabled selected>Select timeline…</option>
+                  <option value="asap">ASAP / Emergency</option>
+                  <option value="this-week">Within a week</option>
+                  <option value="this-month">Within a month</option>
+                  <option value="flexible">I'm flexible</option>
+                </select>
+              </div>
+
+              <div class="form-submit-area">
+                <button type="submit" class="btn btn-primary btn-xl" style="justify-content:center;width:100%;">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                  Get My Quote Fast
+                </button>
+                <div class="form-trust-line">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+                  We respond within 24 hours &middot; No spam, ever
+                </div>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       VIDEO SHOWCASE
+  ====================================================== -->
+  <section class="video-section" id="work">
+    <div class="container">
+
+      <div class="video-section-header reveal">
+        <span class="section-label">See the Work</span>
+        <h2 class="section-heading">Craftsmanship<br /><em>In Action</em></h2>
+        <p class="section-sub" style="margin-inline:auto;max-width:520px;">Real footage from Campbell's shop and job sites — see the precision, skill, and quality that goes into every single weld.</p>
+      </div>
+
+      <div class="video-grid">
+
+        <div class="video-item reveal-left">
+          <video poster="Assets/Bonez Clip 1.mp4.png" preload="none" controls aria-label="Campbell's Welding on-site clip 1">
+            <source src="Assets/Bonez Clip 1.mp4" type="video/mp4" />
+          </video>
+          <div class="video-overlay" aria-hidden="true">
+            <div class="video-item-label">On-Site Work</div>
+            <div class="video-item-sub">Mobile welding in action</div>
+          </div>
+          <button class="video-play-btn" aria-label="Play video">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </button>
+        </div>
+
+        <div class="video-item reveal-right">
+          <video poster="Assets/Bonez Clip 2.mp4.png" preload="none" controls aria-label="Campbell's Welding precision clip 2">
+            <source src="Assets/Bonez Clip 2.mp4" type="video/mp4" />
+          </video>
+          <div class="video-overlay" aria-hidden="true">
+            <div class="video-item-label">Precision Craft</div>
+            <div class="video-item-sub">See the skill up close</div>
+          </div>
+          <button class="video-play-btn" aria-label="Play video">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </button>
+        </div>
+
+        <div class="video-item reveal-left">
+          <video poster="Assets/New Pictures/Image 3.png" preload="none" controls aria-label="Campbell's Welding shop fabrication video">
+            <source src="Assets/1000003250.mp4" type="video/mp4" />
+          </video>
+          <div class="video-overlay" aria-hidden="true">
+            <div class="video-item-label">Shop Fabrication</div>
+            <div class="video-item-sub">Custom metalwork &amp; precision builds</div>
+          </div>
+          <button class="video-play-btn" aria-label="Play video">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </button>
+        </div>
+
+        <div class="video-item reveal-right">
+          <video poster="Assets/New Pictures/Image 8.png" preload="none" controls aria-label="Campbell's Welding in action video">
+            <source src="Assets/1000003272.mp4" type="video/mp4" />
+          </video>
+          <div class="video-overlay" aria-hidden="true">
+            <div class="video-item-label">Welding In Action</div>
+            <div class="video-item-sub">Real work, real results</div>
+          </div>
+          <button class="video-play-btn" aria-label="Play video">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- About Strip -->
+      <div class="about-strip reveal">
+        <div class="about-strip-icon">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+        </div>
+        <div class="about-strip-text">
+          <h3>Built Strong. Welded Right.</h3>
+          <p>We're a dedicated welding company specializing in MIG, TIG, and Stick welding. From aluminum and steel to a variety of other metals, we take pride in delivering strong, precise, and reliable welds. Whether it's custom work, repairs, or fabrication — Campbell's Welding &amp; Fabrication is committed to quality craftsmanship and dependable service. If you need something welded, we're here to get it done right.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================
+       SERVICES
+  ====================================================== -->
+  <section class="services-section" id="services">
+    <div class="container">
+
+      <div class="text-center reveal">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-heading">Expert Services,<br /><em>Every Job</em></h2>
+        <p class="section-sub">From aluminum to structural steel — MIG, TIG, and Stick welding for any project size. We bring precision craftsmanship to every weld.</p>
+      </div>
+
+      <div class="services-grid stagger">
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <h3>Custom Fabrication</h3>
+          <p>Need something built from scratch? We design and fabricate custom metal parts, structures, and assemblies to your exact specifications using precision tooling and quality steel.</p>
+          <div class="service-tags"><span class="service-tag">Steel</span><span class="service-tag">Aluminum</span><span class="service-tag">Custom Build</span></div>
+          <a href="#quote" class="btn btn-ghost">Book This Service <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <h3>Mobile Welding</h3>
+          <p>Can't bring it to the shop? We come to you. Our fully equipped mobile welding service handles on-site repairs and fabrication at your home, farm, or job site.</p>
+          <div class="service-tags"><span class="service-tag">On-Site</span><span class="service-tag">We Come to You</span></div>
+          <a href="#quote" class="btn btn-ghost">Book This Service <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3>Structural Welding</h3>
+          <p>Heavy-duty structural welds for frames, supports, gates, trailers, and industrial applications. Every weld is strong, clean, and built to last under real-world loads.</p>
+          <div class="service-tags"><span class="service-tag">Heavy Duty</span><span class="service-tag">Industrial</span></div>
+          <a href="#quote" class="btn btn-ghost">Book This Service <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07M8.46 8.46a5 5 0 0 0 0 7.07"/></svg>
+          </div>
+          <h3>Equipment Repair</h3>
+          <p>Broken brackets, cracked frames, worn machinery — we repair farm equipment, trailers, tools, and industrial machinery with professional welds that hold up long-term.</p>
+          <div class="service-tags"><span class="service-tag">Repair</span><span class="service-tag">Farm Equipment</span><span class="service-tag">Trailers</span></div>
+          <a href="#quote" class="btn btn-ghost">Book This Service <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <h3>Aluminum Welding</h3>
+          <p>Precision TIG welding for aluminum components, enclosures, and custom builds. Clean, strong welds on a material that demands real skill — we know aluminum inside and out.</p>
+          <div class="service-tags"><span class="service-tag">TIG</span><span class="service-tag">Precision</span><span class="service-tag">Aluminum</span></div>
+          <a href="#quote" class="btn btn-ghost">Book This Service <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Residential &amp; Commercial</h3>
+          <p>Gates, fences, handrails, decorative ironwork, shop upgrades — we handle both residential and commercial welding projects with the same high standard of quality every time.</p>
+          <div class="service-tags"><span class="service-tag">Residential</span><span class="service-tag">Commercial</span><span class="service-tag">Gates</span></div>
+          <a href="#quote" class="btn btn-ghost">Book This Service <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       WHY CAMPBELL'S
+  ====================================================== -->
+  <section class="why-section" id="why">
+    <div class="container">
+
+      <div class="text-center reveal">
+        <span class="section-label">Why Choose Us</span>
+        <h2 class="section-heading">The Campbell's<br /><em>Difference</em></h2>
+        <p class="section-sub">We're not just welders — we're craftsmen who take pride in every job. Here's what sets us apart.</p>
+      </div>
+
+      <div class="why-grid stagger">
+
+        <div class="why-item reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h3>Fast Turnaround</h3>
+          <p>We know your time is money. We work efficiently without cutting corners — delivering your project on time, every time.</p>
+        </div>
+
+        <div class="why-item reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+          <h3>Durable, Quality Welds</h3>
+          <p>Strong, precise, and built to last. We use proper technique and quality materials — no shortcuts, no weak spots.</p>
+        </div>
+
+        <div class="why-item reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <h3>Local &amp; Trusted in NC</h3>
+          <p>We're part of the North Carolina community. Local reputation matters — and we've built ours one quality job at a time.</p>
+        </div>
+
+        <div class="why-item reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+          <h3>Mobile Service</h3>
+          <p>Our truck comes fully stocked. Whether farm, construction site, or your driveway — we weld where you need us.</p>
+        </div>
+
+        <div class="why-item reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <h3>Transparent Pricing</h3>
+          <p>No hidden fees. No surprises. We give you a clear quote upfront and stick to it — always.</p>
+        </div>
+
+        <div class="why-item reveal">
+          <div class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+          <h3>MIG · TIG · Stick</h3>
+          <p>Fluent in all major welding processes — steel, aluminum, stainless. The right method for every material and every job.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       PORTFOLIO
+  ====================================================== -->
+  <section class="portfolio-section" id="portfolio">
+    <div class="container">
+
+      <div class="text-center reveal">
+        <span class="section-label">Our Work</span>
+        <h2 class="section-heading">Straight from<br /><em>The Shop</em></h2>
+        <p class="section-sub">Real projects. Real results. Every photo is from an actual Campbell's job — no stock images, no filler.</p>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <div class="portfolio-item reveal">
+          <img src="Assets/New Pictures/Image.png" alt="Welder on-site with excavator" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-label">On-Site Welding</div>
+            <div class="portfolio-overlay-type"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Live Work · Mobile Service</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal">
+          <img src="Assets/New Pictures/Image 2.png" alt="Welding sparks outdoors close-up" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-label">Sparks Flying</div>
+            <div class="portfolio-overlay-type"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>MIG Welding · On-Site</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal">
+          <img src="Assets/New Pictures/Image 3.png" alt="Large structural steel fabrication in warehouse" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-label">Structural Steel Build</div>
+            <div class="portfolio-overlay-type"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Heavy Duty · Industrial</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal">
+          <img src="Assets/New Pictures/Image 5.png" alt="Welder crouching outdoors with sparks" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-label">Field Welding</div>
+            <div class="portfolio-overlay-type"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Stick Welding · On-Site</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal">
+          <img src="Assets/New Pictures/Image 6.png" alt="Rainbow TIG weld bead close-up" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-label">Precision TIG Weld</div>
+            <div class="portfolio-overlay-type"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>TIG · Aluminum</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal">
+          <img src="Assets/New Pictures/Image 7.png" alt="TIG welding close-up on pipe" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-label">Pipe Welding</div>
+            <div class="portfolio-overlay-type"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>TIG Welding · Stainless</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal">
+          <img src="Assets/New Pictures/Image 8.png" alt="Welder working at night with dramatic sparks" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-label">Night Work</div>
+            <div class="portfolio-overlay-type"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>MIG · Any Conditions</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal">
+          <img src="Assets/New Pictures/Image 9.png" alt="Dramatic welding sparks arc shot" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-label">Arc Welding</div>
+            <div class="portfolio-overlay-type"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Structural · Steel</div>
+          </div>
+        </div>
+
+        <div class="portfolio-item reveal">
+          <img src="Assets/New Pictures/Image 10.png" alt="Welder grinding metal with sparks flying" loading="lazy" />
+          <div class="portfolio-overlay">
+            <div class="portfolio-overlay-label">Finishing Work</div>
+            <div class="portfolio-overlay-type"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Quality Workmanship</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center;margin-top:var(--sp-10);">
+        <a href="#quote" class="btn btn-primary btn-lg reveal">
+          Start Your Project
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =====================================================
+       TESTIMONIALS
+  ====================================================== -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+
+      <div class="text-center reveal">
+        <span class="section-label">Customer Reviews</span>
+        <h2 class="section-heading">What North Carolina<br /><em>Is Saying</em></h2>
+      </div>
+
+      <div class="testimonials-grid stagger">
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-quote">"Called Campbell's about a cracked trailer hitch — they came to my property the next day and had it welded stronger than new within an hour. Unreal service. Won't use anyone else."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">MR</div>
+            <div>
+              <div class="testimonial-name">Marcus R.</div>
+              <div class="testimonial-location">Concord, NC</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-quote">"Had Campbell's build a custom steel rack for my shop. Showed them a sketch on my phone — they got it exactly right, ahead of schedule, and the welds are flawless. Professional all the way."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">DT</div>
+            <div>
+              <div class="testimonial-name">Darnell T.</div>
+              <div class="testimonial-location">Charlotte, NC</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars" aria-label="5 out of 5 stars">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-quote">"I manage a construction company and we use Campbell's for all our on-site welding needs. Reliable, fast, and quality is always consistent. They're our go-to, no question about it."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" aria-hidden="true">SH</div>
+            <div>
+              <div class="testimonial-name">Sandra H.</div>
+              <div class="testimonial-location">Kannapolis, NC</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       LOCAL NC
+  ====================================================== -->
+  <section class="local-section" id="contact">
+    <div class="container">
+      <div class="local-split">
+
+        <div class="local-info reveal-left">
+          <span class="section-label">Service Area</span>
+          <h2 class="section-heading">Proudly Serving<br /><em>North Carolina</em></h2>
+          <p class="section-sub">Based in North Carolina, we serve the greater Charlotte metro and surrounding communities. Need us at your location? We travel for the job.</p>
+
+          <div class="local-cities">
+            <span class="city-tag">Charlotte</span>
+            <span class="city-tag">Concord</span>
+            <span class="city-tag">Kannapolis</span>
+            <span class="city-tag">Mooresville</span>
+            <span class="city-tag">Gastonia</span>
+            <span class="city-tag">Huntersville</span>
+            <span class="city-tag">Salisbury</span>
+            <span class="city-tag">Monroe</span>
+            <span class="city-tag">Albemarle</span>
+            <span class="city-tag">Statesville</span>
+            <span class="city-tag">And beyond...</span>
+          </div>
+
+          <div class="local-contact-card">
+            <div class="local-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.68 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>Call or Text: <a href="tel:9808005124">980-800-5124</a></span>
+            </div>
+            <div class="local-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <span>Available 24/7 — We never miss a call</span>
+            </div>
+            <div class="local-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+              <span>Mobile Service: Available — we come to you</span>
+            </div>
+            <a href="#quote" class="btn btn-primary" style="margin-top:var(--sp-2);justify-content:center;">Contact Us Now — We're Ready</a>
+          </div>
+        </div>
+
+        <div class="reveal-right">
+          <div class="local-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d208626.0396939396!2d-80.97564177041936!3d35.22708930000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88541fc4fc381a81%3A0x884650e6bf43d164!2sCharlotte%2C%20NC!5e0!3m2!1sen!2sus!4v1714000000000!5m2!1sen!2sus"
+              title="Campbell's Welding service area map — Charlotte, NC"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       CTA BANNER
+  ====================================================== -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-banner-inner">
+
+        <div class="cta-banner-text reveal-left">
+          <h2 class="cta-title">Need Something<br />Welded Done Right?</h2>
+          <p class="cta-sub">Don't wait — spots fill up fast. Call or text us now and we'll get started today.</p>
+        </div>
+
+        <div class="cta-banner-actions reveal-right">
+          <a href="tel:9808005124" class="cta-phone-link">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.68 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            980-800-5124
+          </a>
+          <a href="#quote" class="btn btn-primary btn-lg">
+            Book Your Service
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <div class="footer-logo-main">Campbell<span>'s</span></div>
+          <p class="footer-tagline">Expert MIG, TIG &amp; Stick welding in North Carolina. Built strong. Welded right.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Custom Fabrication</a></li>
+            <li><a href="#services">Mobile Welding</a></li>
+            <li><a href="#services">Structural Welding</a></li>
+            <li><a href="#services">Equipment Repair</a></li>
+            <li><a href="#services">Aluminum Welding</a></li>
+            <li><a href="#services">Residential &amp; Commercial</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="#work">Our Work</a></li>
+            <li><a href="#why">Why Campbell's</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#quote">Book Your Service</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.68 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.59 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span><a href="tel:9808005124">980-800-5124</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>North Carolina</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            <span>Open 24/7 — Always Available</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Campbell's Welding &amp; Fabrication. All rights reserved.</p>
+        <div class="footer-badges">
+          <span class="footer-badge"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Licensed &amp; Insured</span>
+          <span class="footer-badge"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/></svg>Serving NC</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Background Music -->
+  <audio id="bgMusic" loop preload="none">
+    <source src="Assets/lofi-bg.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Music Toggle Button -->
+  <button class="music-toggle-btn" id="musicToggle" aria-label="Toggle background music" title="Toggle music">
+    <svg class="music-icon-on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+    </svg>
+    <svg class="music-icon-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+      <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+      <line x1="2" y1="2" x2="22" y2="22"/>
+    </svg>
+  </button>
+
+  <script src="js/main.js"></script>
+  <script>
+    (function() {
+      var btn = document.getElementById('musicToggle');
+      var audio = document.getElementById('bgMusic');
+      var iconOn = btn.querySelector('.music-icon-on');
+      var iconOff = btn.querySelector('.music-icon-off');
+      var playing = false;
+
+      audio.volume = 0.25;
+
+      btn.addEventListener('click', function() {
+        if (playing) {
+          audio.pause();
+          iconOn.style.display = 'none';
+          iconOff.style.display = 'block';
+          btn.classList.remove('active');
+        } else {
+          audio.play().catch(function() {});
+          iconOn.style.display = 'block';
+          iconOff.style.display = 'none';
+          btn.classList.add('active');
+        }
+        playing = !playing;
+      });
+    })();
+  </script>
+</body>
+</html>

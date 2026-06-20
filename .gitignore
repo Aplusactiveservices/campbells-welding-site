@@ -1,0 +1,12 @@
+# Large video files - host separately (too big for GitHub)
+Assets/*.mp4
+Assets/*.mov
+Assets/**/*.mp4
+Assets/**/*.mov
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Memory folder
+memory/
