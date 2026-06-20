@@ -1,0 +1,10 @@
+# Dev/upload scripts — not needed on server
+upload_videos.py
+make_unlisted.py
+client_secrets.json
+youtube_token.pickle
+youtube_token_full.pickle
+memory/
+
+# Node
+node_modules/

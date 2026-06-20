@@ -1986,3 +1986,10 @@ textarea.form-control {
   color: var(--clr-accent);
   background: rgba(15, 20, 28, 0.92);
 }
+.music-toggle-btn.pulse {
+  animation: music-pulse 1.8s ease-in-out infinite;
+}
+@keyframes music-pulse {
+  0%, 100% { box-shadow: 0 4px 20px rgba(0,0,0,0.4), 0 0 0 0 rgba(255,107,0,0.5); }
+  50% { box-shadow: 0 4px 20px rgba(0,0,0,0.4), 0 0 0 10px rgba(255,107,0,0); }
+}
